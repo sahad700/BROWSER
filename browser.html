@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Browser</title>
+    <link rel="stylesheet" type="text/css" href="browser.css">
+</head>
+<body>
+    <div class="browser">
+        <div class="address-bar">
+            <input type="text" id="urlInput" placeholder="Enter URL">
+            <button onclick="loadUrl()">Go</button>
+        </div>
+        <div class="content">
+            <iframe id="contentFrame"></iframe>
+        </div>
+    </div>
+    <script src="browser.js"></script>
+</body>
+</html>
